@@ -37,7 +37,6 @@ app.post('/message', (req, res) => {
     });
   }
 
-  // default reply
   return res.send({
     detectedIntent: "none",
     reply: "Sorry, I did not understand."
